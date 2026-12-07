@@ -1,0 +1,16 @@
+# Gamla adresser fran tidigare sajt -> nya sidor (301 = permanent flytt)
+Redirect 301 /ansiktsbehandling.html https://www.yourskinclinic.se/ansiktsbehandlingar.html
+Redirect 301 /kemiskpeeling.html https://www.yourskinclinic.se/kemisk-peeling.html
+Redirect 301 /kosmetisk_tatuering.html https://www.yourskinclinic.se/pmu-bryn-lappar.html
+Redirect 301 /isr.html https://www.yourskinclinic.se/
+
+# Interna arbetsfiler ska inte kunna visas pa natet
+RedirectMatch 404 ^/\.(claude|git)(/|$)
+RedirectMatch 404 \.md$
+RedirectMatch 404 \.local-backup\.html$
+RedirectMatch 404 ^/images/skinpenheader4(\.htm|_files)
+RedirectMatch 404 ^/LADDA-UPP
+
+# Oanvanda originalbilder (kundfoton) ska inte kunna visas pa natet
+RedirectMatch 404 ^/images/(Åldersvårtor\.jpeg|ansiktsbehandlinghero\.jpg|blackheads\.jpeg|Cherryspots\.jpg|cosmopeelpanna1\.JPG|cosmopeelpanna2JPG\.JPG|cosmopeelsida1\.JPG|cystisk\.jpg|dynamiskarynkor\.jpeg|Fibrom\.jpg|finalinjer\.jpeg|franskmarkeringe1\.jpg|fransmarkeringf1\.jpg|hemagiom\.jpg|IMG_1961\.jpg|IMG_2463\.jpg|IMG_2463\.webp|Isabellafoto\.jpg|kombo2\.JPG|komboe1\.jpg|kombof1\.jpg|komedoner\.jpg|laseraxill1fore\.jpg|Laseraxillefter\.jpg|laserbikini,foreefter\.JPG|laserharborttagning\.png|lasernackefore\.JPG|lashliftindex\.webp|Leverfläckar\.jpg|liopblushe4\.jpg|lipblusff3\.jpg|lipblush1e\.jpg|lipblush1f\.jpg|lipblush5\.JPG|lipblushe3\.jpg|lipblushf2\.jpg|lipblushf4\.jpg|lipblushhealedf2\.jpg|manfront\.jpg|manfront\.png|microbladningalopecia\.JPG|microneedlingFEhoger2\.JPG|nanobrowsf1\.jpg|nanobrowsf2\.jpg|nedsattspanst\.jpeg|papulopustular\.webp|PMUindex\.jpg|powder1f\.jpg|powder3\.jpg|powdere1\.jpg|powdere2\.jpg|powderf2\.jpg|seborroiskkeratos\.jpg|skinpen\-ba\-hals\.webp|skinpen\-ba\-ogon\.webp|skinpene2\.jpg|skinpene2\.webp|skinpenheader4\.png|statiskarynkor\.jpeg|whiteheads\.jpeg|womenfront\.jpg|womenfront\.png)$
+RedirectMatch 404 ^/skinpen-kampanj-gammal\.html$

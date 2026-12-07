@@ -42,8 +42,12 @@
   </script>
   <style>body{font-family:'Inter',system-ui,sans-serif}</style>
 </head>
-<body class="bg-stone text-body min-h-screen px-5 py-16">
-  <main class="max-w-lg w-full mx-auto text-center bg-white rounded-3xl border border-line shadow-xl px-6 sm:px-10 py-12">
+<body class="bg-body text-stone min-h-screen px-5 py-12">
+  <!-- Banner: Börja nu, redo för beach 2027 -->
+  <div class="max-w-lg mx-auto mb-8 text-center">
+    <span class="inline-block rounded-full border border-gold/60 px-5 py-2 text-xs sm:text-sm font-semibold uppercase tracking-[0.18em] text-stone-2">Börja nu, <span class="text-gold">redo för beach 2027</span></span>
+  </div>
+  <main class="max-w-lg w-full mx-auto text-center bg-white rounded-3xl border border-line shadow-2xl px-6 sm:px-10 py-12">
     <div class="mx-auto mb-6 h-16 w-16 rounded-full bg-forest text-white flex items-center justify-center">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" class="h-8 w-8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>
     </div>
@@ -58,7 +62,7 @@
 
   <!-- Countdown – platsen hålls i 10 min (ren JS, ingen blockering vid 0) -->
   <section class="max-w-2xl w-full mx-auto mt-8 -mb-2 text-center">
-    <p id="countdown-text" class="text-sm font-medium text-ink mb-3">Din plats hålls i 10 minuter – välj behandling innan tiden går ut.</p>
+    <p id="countdown-text" class="text-sm font-medium text-stone mb-3">Din plats hålls i 10 minuter – välj behandling innan tiden går ut.</p>
     <div class="flex items-center justify-center gap-3 sm:gap-4">
       <div class="rounded-2xl border border-line bg-white px-4 py-3 min-w-[68px] sm:min-w-[80px]">
         <span id="cd-hh" class="block font-serif text-3xl sm:text-4xl text-ink leading-none">00</span>
@@ -81,9 +85,9 @@
   <section class="max-w-2xl w-full mx-auto my-8">
     <div class="text-center mb-6">
       <span class="inline-block text-xs font-semibold uppercase tracking-[0.18em] text-gold mb-2">Hårborttagning med laser</span>
-      <h2 class="font-serif text-2xl sm:text-3xl text-ink mb-2">Välj ditt område</h2>
-      <p class="text-sm text-body/70">Armhålorna ingår på köpet (värde 595 kr) – välj behandlingen du vill boka.</p>
-      <div class="mt-5 border-t border-line"></div>
+      <h2 class="font-serif text-2xl sm:text-3xl text-stone mb-2">Välj ditt område</h2>
+      <p class="text-sm text-stone/75">Armhålorna ingår på köpet (värde 595 kr) – välj behandlingen du vill boka.</p>
+      <div class="mt-5 border-t border-white/15"></div>
     </div>
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
 

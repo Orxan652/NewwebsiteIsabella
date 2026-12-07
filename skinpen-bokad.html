@@ -17,9 +17,21 @@
   'https://connect.facebook.net/en_US/fbevents.js');
   fbq('init', '28289277947326970');
   fbq('track', 'PageView');
-  // Bokning klar -> Schedule (en gång per besök)
-  try { if (!sessionStorage.getItem('yscScheduled')) { fbq('track', 'Schedule', { content_name: 'SkinPenKampanj', value: 1795, currency: 'SEK' }); sessionStorage.setItem('yscScheduled','1'); } }
-  catch (e) { fbq('track', 'Schedule', { content_name: 'SkinPenKampanj', value: 1795, currency: 'SEK' }); }
+  // Bokning klar -> Schedule, bara om besökaren kommer direkt från HighLevel-kalendern,
+  // inte vid omladdning, och max en gång per 30 dagar på samma enhet.
+  (function () {
+    try {
+      var fromCalendar = /leadconnectorhq\.com|msgsndr\.com/i.test(document.referrer || '');
+      var nav = (performance.getEntriesByType && performance.getEntriesByType('navigation')[0]) || {};
+      var isReload = nav.type === 'reload' || nav.type === 'back_forward';
+      var last = parseInt(localStorage.getItem('yscScheduledAt') || '0', 10);
+      var recent = last && (Date.now() - last) < 30 * 24 * 60 * 60 * 1000;
+      if (fromCalendar && !isReload && !recent) {
+        fbq('track', 'Schedule', { content_name: 'SkinPenKampanj', value: 1795, currency: 'SEK' });
+        localStorage.setItem('yscScheduledAt', String(Date.now()));
+      }
+    } catch (e) {}
+  })();
   </script>
   <noscript><img height="1" width="1" style="display:none"
   src="https://www.facebook.com/tr?id=28289277947326970&ev=PageView&noscript=1"
